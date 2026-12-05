@@ -1,0 +1,6 @@
+* text=auto
+
+# Shell-скрипты и Dockerfile — только LF (CRLF ломает их в Linux/WSL/Docker).
+*.sh            text eol=lf
+Dockerfile      text eol=lf
+docker/doctor   text eol=lf
